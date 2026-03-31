@@ -1,0 +1,13 @@
+awscli on windows 
+
+>msiexec.exe /i https://awscli.amazonaws.com/AWSCLIV2.msi
+shutdown the commmand prompt , and agin run the commnad prompt
+>aws --version
+aws-cli/2.34.20 Python/3.14.3 Windows/11 exe/AMD64
+>aws configure ----- it will ask for aws access key and secret key and default region name(which should be us-east-1) and default output format should be none
+after providing necessary information.
+>aws ec2 describe-instances
+>aws iam list-users
+>aws s3api list-buckets
+>aws s3 ls
+
